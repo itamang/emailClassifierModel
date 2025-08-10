@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My webpage </title>
+        <style>
+            body {
+                text-align: center;
+            }
+            button {
+                background-color: red;
+                text-decoration-color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <h1> Email Classifier </h1>
+        <form method="post" action="/predict">
+            <textarea name="content" placeholder="Enter email Body" rows ="16" cols="30">{{email}}</textarea>
+            <div>
+            <button type="submit">Check Spam</button>
+            <a href="/">Reset</a>
+            </div>
+        </form>
+        <h2>{{predictions}}</h2>
+    </body>
+</html>
